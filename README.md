@@ -1,26 +1,32 @@
-# hey, i'm sreenitya👋
+## hey! i'm sreenitya :)
 
-CS undergrad at **IIT Jodhpur**. Interned as Summer Analyst at **JPMorgan Chase** and Full Stack Developer at **Pulsegen Tech**
+cs undergrad at iit jodhpur. i'm the kind of curious where picking up one thing turns into wanting to learn the whole field. lately that's meant machine learning, ai agents, quant and a fair few experiments that went somewhere unexpected.
 
-I work on distributed systems, ML retrieval and agentic systems, and I like shipping things people can actually click on.
+### experience
 
-### Featured projects
+- **jpmorgan chase**: software engineering summer analyst
+- **pulsegen**: shipped ai, frontend and backend features used by ~20 b2b clients
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Meme Search**](https://github.com/SreenityaThatikunta/meme-search) | Search engine that finds a meme by describing it (“cat staring at a laptop”). It matches both the picture and the text in it, using CLIP embeddings and OCR in a FAISS vector index, across about 7,000 memes. Usable from a web app, a REST API or a Chrome extension | Python, CLIP, FAISS, FastAPI, MongoDB |
-| [**P2P Gossip Network**](https://github.com/SreenityaThatikunta/P2P-Gossip-Network) | A decentralized network with no central server. Nodes spread messages to each other by gossip and vote (quorum consensus) to admit new nodes or remove failed ones. Built from scratch in C++ on raw sockets and threads | C++17, POSIX sockets, threads |
-| [**Sarcio: Warehouse Plan Repair**](https://github.com/SreenityaThatikunta/warehouse-plan-repair) | Keeps a fleet of warehouse robots moving when one breaks down or a path is blocked. Instead of replanning every robot, nearby robots negotiate a local fix: 0 collisions in 1,700 simulated runs, and about 6x fewer plans changed than a full replan. [Live demo](https://sarcio.sreenitya.in) | Python, Space-Time A*, Pyodide |
-| [**PixArt-α LoRA**](https://github.com/SreenityaThatikunta/PixArt-Alpha-LoRA) | Teaches an AI image generator to draw realistic hands, a well-known weak spot. Fine-tunes the model with LoRA, training under 1% of its weights, which improved image quality (FID) by 13% | PyTorch, Diffusers, PEFT, W&B |
-| [**QuantAlpha**](https://github.com/SreenityaThatikunta/quant-alpha-research) | Tests whether a stock-prediction signal would really make money, using a pipeline built so the model never sees future data. It made 187k predictions across 592 US stocks, then stress-tested trading costs and delays. The signal didn’t survive the stress tests, so it was rejected rather than oversold | Python, pandas, scikit-learn |
-| [**Minichess Agent**](https://github.com/SreenityaThatikunta/minichess-agent) | A chess-playing AI for a smaller 6x8 board. It looks about 13 moves ahead within a 60-second game, in pure Python with no libraries, using alpha-beta search and position caching | Python, alpha-beta, transposition tables |
+### things i've built
 
-### Smaller tools
+- **[visus](https://github.com/SreenityaThatikunta/Visus)**: tell it "glasses" or "mask" and it finds them on a face, pixel by pixel. fine-tuned CLIP on a 29.7k-face dataset i built myself. 0.965 IoU, and it correctly says "nothing there" 99.7% of the time.
+- **[peeralpha](https://github.com/SreenityaThatikunta/peeralpha)**: built an RL agent that writes its own trading formulas for the nifty 200. 1.5 sharpe vs 1.2 for a hand-built factor. [live](https://peeralpha.sreenitya.in)
+- **[amazon-ml-challenge](https://github.com/SreenityaThatikunta/amazon-ml-challenge)**: matched 10M records to 1.7M businesses with retrieval, LightGBM and a cross-encoder re-ranker. rank 789 of 20,000+ teams.
+- **[academic-helpdesk-agent](https://github.com/SreenityaThatikunta/academic-helpdesk-agent)**: an ai agent that answers students' academic questions so the helpdesk doesn't have to.
+- **[p2p gossip network](https://github.com/SreenityaThatikunta/P2P-Gossip-Network)**: computers that gossip and vote out the ones that go quiet.
+- **[gambit](https://github.com/SreenityaThatikunta/mechanism-design)**: simulation and visualization of game theory and mechanism design. [live](https://gambit.sreenitya.in)
 
-[Vroomies](https://github.com/SreenityaThatikunta/vroomies) solves a sliding-car puzzle from a screenshot · [You Had Me at Outfit](https://you-had-me-at-outfit.vercel.app) is a weather-aware outfit picker · [readme2pdf](https://github.com/SreenityaThatikunta/readme2pdf) turns Markdown into a PDF from the terminal · [Unsplash Menubar](https://github.com/SreenityaThatikunta/unsplash-menubar-wallpaper) is a macOS wallpaper app
+### side quests
 
-### Toolbox
+- **[terria](https://terria-xi.vercel.app/)**: like wordle, but with places
+- **[you had me at outfit](https://you-had-me-at-outfit.vercel.app/)**: cuz picking an outfit apparently needed software
+- **[lumière](https://lumiere-wallpapers.vercel.app/)**: unsplash wallpapers app for android
+- **[photobooth](https://pic-booth-ten.vercel.app/)**: strike a pose, save the moment
+- **[workout tracker](https://taupe-axolotl-dd90b4.netlify.app/)**: no app did exactly what i wanted, so i made one
+- **[meme search](https://github.com/SreenityaThatikunta/meme-search)**: type "monday morning", get the perfect meme
 
-Python, C++, TypeScript, Java · React, Node.js, FastAPI · PyTorch, FAISS, scikit-learn · MongoDB, PostgreSQL · Docker, GitHub Actions
+---
 
-[Portfolio](https://www.sreenitya.in) · [LinkedIn](https://www.linkedin.com/in/sreenitya-thatikunta-b16a8a287) · [Email](mailto:sreenityathatikunta@gmail.com) · [LeetCode](https://leetcode.com/u/that_s/)
+when i'm not building stuff, you'll prolly find me obsessing over f1, taking pictures, deep into a movie or series, or sleeping zzz...
+
+more at [sreenitya.in](https://www.sreenitya.in)
